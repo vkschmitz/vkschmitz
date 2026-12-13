@@ -26,10 +26,16 @@ My background combines Administration, Technology, and Education. This shapes an
 
 ### Technology & Data Platforms
 - Databricks and Lakehouse architecture
-- Azure and the Microsoft ecosystem
+- Azure and AWS cloud ecosystems
 - Analytics Engineering concepts and practices
 - SQL, Python, PySpark, and data products
-- Microsoft Copilot and AI adoption initiatives
+- AI capabilities across Microsoft and AWS ecosystems
+- Databricks AI/BI and Genie
+
+### BI & Dashboards
+- Power BI, Tableau, and Looker
+- Databricks AI/BI dashboards and Genie
+- Business metrics, analytical insights, and data visualization
 
 ---
 
@@ -59,9 +65,10 @@ Repository: [corporate-learning-lakehouse](https://github.com/vkschmitz/corporat
 |---|---|
 | Data Governance | Operating models, stewardship, ownership, policies, and accountability |
 | Data Literacy | Learning paths, capability frameworks, and data-informed decision-making |
-| AI Enablement | Copilot adoption, practical AI use cases, and productivity workflows |
+| AI Enablement | AI adoption, practical use cases, and productivity workflows |
 | Corporate Education | Learning experiences, enablement programs, and executive learning journeys |
 | Data & Analytics | Databricks, Lakehouse concepts, SQL, Python, PySpark, and learning analytics |
+| BI & Dashboards | Power BI, Tableau, Looker, Databricks AI/BI, and Genie |
 | Organizational Adoption | Change enablement, engagement, adoption indicators, and continuous improvement |
 
 ---
@@ -70,9 +77,10 @@ Repository: [corporate-learning-lakehouse](https://github.com/vkschmitz/corporat
 
 ```text
 Data & Governance: Data Governance · Data Quality · Data Stewardship · Metadata
-Data Platforms: Databricks · Lakehouse · Delta Lake · Azure
-Analytics: SQL · Python · PySpark · Power BI · Analytics Engineering
-AI & Enablement: Microsoft Copilot · Copilot Studio · AI Enablement
+Cloud & Data Platforms: Databricks · Lakehouse · Delta Lake · Azure · AWS
+Analytics Engineering: SQL · Python · PySpark · Data Products
+BI & Dashboards: Power BI · Tableau · Looker · Databricks AI/BI · Genie
+AI & Enablement: AWS AI · Microsoft Copilot · Copilot Studio · Databricks Genie
 Learning: Data Literacy · Learning Analytics · Corporate Education
 ```
 
