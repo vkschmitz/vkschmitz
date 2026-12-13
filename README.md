@@ -4,9 +4,9 @@
 
 I work at the intersection of data governance, organizational learning, and technology adoption. My focus is helping organizations build the capabilities, operating models, and learning practices needed to use data and AI responsibly and effectively.
 
-I connect business and technical perspectives — translating governance principles and technology capabilities into practical programs, clear responsibilities, adoption strategies, and measurable outcomes.
+I connect business and technical perspectives by translating governance principles and technology capabilities into practical programs, clear responsibilities, adoption strategies, and measurable outcomes.
 
-My background combines Administration, Technology, and Education, shaping an approach that considers not only how data and AI solutions are built, but also how people, teams, and organizations learn to use them.
+My background combines Administration, Technology, and Education. This shapes an approach that considers not only how data and AI solutions are built, but also how people, teams, and organizations learn to use them.
 
 ---
 
@@ -29,7 +29,7 @@ My background combines Administration, Technology, and Education, shaping an app
 - Azure and the Microsoft ecosystem
 - Analytics Engineering concepts and practices
 - SQL, Python, PySpark, and data products
-- Copilot, Copilot Studio, and workflow automation
+- Microsoft Copilot and AI adoption initiatives
 
 ---
 
@@ -72,7 +72,7 @@ Repository: [corporate-learning-lakehouse](https://github.com/vkschmitz/corporat
 Data & Governance: Data Governance · Data Quality · Data Stewardship · Metadata
 Data Platforms: Databricks · Lakehouse · Delta Lake · Azure
 Analytics: SQL · Python · PySpark · Power BI · Analytics Engineering
-AI & Automation: Microsoft Copilot · Copilot Studio · Power Automate · AI Enablement
+AI & Enablement: Microsoft Copilot · Copilot Studio · AI Enablement
 Learning: Data Literacy · Learning Analytics · Corporate Education
 ```
 
