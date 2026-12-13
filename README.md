@@ -1,4 +1,4 @@
-# VKSchmitz 
+# VKSchmitz
 
 **Data Literacy & AI Enablement | Data Governance | Analytics Engineering | AI Engineering**
 
@@ -14,8 +14,8 @@ My work focuses on helping organizations turn data and AI capabilities into real
 - **AI Enablement for business and technical teams**
 - **Data Governance and responsible AI adoption**
 - **Lakehouse architectures with Databricks**
-- **Analytics Engineering with PySpark, SQL, and Power BI**
-- **Microsoft ecosystem: Azure, Power Platform, Copilot, and automation**
+- **Analytics Engineering with PySpark, SQL, and Python**
+- **Microsoft ecosystem: Azure, M365 Copilot, and Copilot Studio**
 - **Corporate learning platforms for data and AI adoption**
 
 ---
@@ -59,5 +59,5 @@ I like creating MVPs and practical systems that connect:
 ```text
 Databricks · PySpark · SQL · Delta Lake · Azure · Power BI · AI Enablement
 Python · GitHub · Data Governance · Analytics Engineering · AI Agents
-Copilot · Power Automate · Learning Analytics · Data Literacy 
+Copilot · Power Automate · Learning Analytics · Data Literacy
 ```
