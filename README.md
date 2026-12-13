@@ -1,22 +1,35 @@
 # VKSchmitz
 
-**Data Literacy & AI Enablement | Data Governance | Analytics Engineering | AI Engineering**
+**Data Governance | Data Literacy | AI Enablement**
 
-I design and build practical data and AI enablement solutions for corporate environments, connecting strategy, governance, learning, automation, and scalable analytics platforms.
+I work at the intersection of data governance, organizational learning, and technology adoption. My focus is helping organizations build the capabilities, operating models, and learning practices needed to use data and AI responsibly and effectively.
 
-My work focuses on helping organizations turn data and AI capabilities into real business adoption through clear operating models, hands-on education, and modern engineering practices.
+I connect business and technical perspectives — translating governance principles and technology capabilities into practical programs, clear responsibilities, adoption strategies, and measurable outcomes.
+
+My background combines Administration, Technology, and Education, shaping an approach that considers not only how data and AI solutions are built, but also how people, teams, and organizations learn to use them.
 
 ---
 
-## Current focus
+## Professional focus
 
-- **Data Literacy as a strategic capability**
-- **AI Enablement for business and technical teams**
-- **Data Governance and responsible AI adoption**
-- **Lakehouse architectures with Databricks**
-- **Analytics Engineering with PySpark, SQL, and Python**
-- **Microsoft ecosystem: Azure, M365 Copilot, and Copilot Studio**
-- **Corporate learning platforms for data and AI adoption**
+### Data Governance
+- Governance operating models, roles, and responsibilities
+- Data ownership, stewardship, and accountability
+- Governance practices aligned with business needs
+- Responsible data and AI adoption
+
+### Data Literacy & AI Enablement
+- Data and AI capability development
+- Corporate learning programs and learning journeys
+- Enablement for business, technical teams, and leadership
+- Adoption strategies, practical use cases, and impact measurement
+
+### Technology & Data Platforms
+- Databricks and Lakehouse architecture
+- Azure and the Microsoft ecosystem
+- Analytics Engineering concepts and practices
+- SQL, Python, PySpark, and data products
+- Copilot, Copilot Studio, and workflow automation
 
 ---
 
@@ -24,40 +37,47 @@ My work focuses on helping organizations turn data and AI capabilities into real
 
 ### Corporate Learning Lakehouse
 
-A learning and analytics engineering platform using **Databricks, PySpark, and Lakehouse Architecture** to simulate **Data Literacy** and **AI Enablement** adoption in corporate environments.
+A portfolio project exploring how **Data Literacy, AI Enablement, and Learning Analytics** can connect through modern data architecture.
 
-The goal is to demonstrate how companies can combine:
+Using **Databricks, PySpark, and Lakehouse concepts**, the project simulates how an organization could organize learning data, structure analytics workflows, and monitor capability development and adoption.
 
-- Learning analytics
-- Data governance
-- AI adoption programs
-- Business enablement
-- Lakehouse engineering
-- Executive and operational KPIs
+The project explores the connection between:
+
+- Learning analytics and capability development
+- Data governance and data quality
+- Data and AI adoption programs
+- Analytics Engineering and Lakehouse architecture
+- Operational and executive indicators
 
 Repository: [corporate-learning-lakehouse](https://github.com/vkschmitz/corporate-learning-lakehouse)
 
 ---
 
-## What I build
+## How I connect these disciplines
 
-I like creating MVPs and practical systems that connect:
-
-| Area | Examples |
+| Dimension | Practical application |
 |---|---|
-| Data Literacy | Learning paths, capability frameworks, adoption metrics |
-| AI Enablement | Copilot workflows, AI agents, prompt systems, productivity automation |
-| Data Governance | Data quality, stewardship, metadata, policies, responsible AI |
-| Lakehouse | Databricks, Delta Lake, PySpark, SQL, medallion architecture |
-| Analytics Engineering | Business metrics, semantic layers, dashboards, data products |
-| Corporate Education | Enablement programs, hands-on labs, executive learning journeys |
+| Data Governance | Operating models, stewardship, ownership, policies, and accountability |
+| Data Literacy | Learning paths, capability frameworks, and data-informed decision-making |
+| AI Enablement | Copilot adoption, practical AI use cases, and productivity workflows |
+| Corporate Education | Learning experiences, enablement programs, and executive learning journeys |
+| Data & Analytics | Databricks, Lakehouse concepts, SQL, Python, PySpark, and learning analytics |
+| Organizational Adoption | Change enablement, engagement, adoption indicators, and continuous improvement |
 
 ---
 
-## Tech stack
+## Technology ecosystem
 
 ```text
-Databricks · PySpark · SQL · Delta Lake · Azure · Power BI · AI Enablement
-Python · GitHub · Data Governance · Analytics Engineering · AI Agents
-Copilot · Power Automate · Learning Analytics · Data Literacy
+Data & Governance: Data Governance · Data Quality · Data Stewardship · Metadata
+Data Platforms: Databricks · Lakehouse · Delta Lake · Azure
+Analytics: SQL · Python · PySpark · Power BI · Analytics Engineering
+AI & Automation: Microsoft Copilot · Copilot Studio · Power Automate · AI Enablement
+Learning: Data Literacy · Learning Analytics · Corporate Education
 ```
+
+---
+
+## Research interests
+
+My academic interests include corporate learning, sociotechnical networks, digital technologies, and the ways organizations develop knowledge and capabilities in data- and AI-driven environments.
